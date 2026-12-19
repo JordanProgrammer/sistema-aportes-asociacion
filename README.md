@@ -3,7 +3,11 @@
 Práctica Experimental 01 de **Estructura de Datos (UEA-L-UFB-032)**, Unidad I: *Tipos de datos*.
 Universidad Estatal Amazónica, Carrera de Tecnologías de la Información.
 
-Autor: **Jordan Leonel Valderramo Solórzano**
+Autores:
+
+- Jordan Leonel Valderramo Solórzano
+- Karelys Estefania Cedeño Alcivar
+- Arelys Dayana Pezo Yagual
 
 Es una aplicación de consola en Java para registrar a los integrantes de una asociación de empleados y sus aportes mensuales. Genera un reporte en forma de **matriz integrante × mes**, con totales y promedios.
 
